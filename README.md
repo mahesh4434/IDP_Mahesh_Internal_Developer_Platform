@@ -97,6 +97,6 @@ http://localhost:3000
 
 ## License
 
-This project is for internal use. Contact the DevOps team for more information.
+This project is for internal use. Contact the Mahesh4434 Owner for more information.
 
 ```
